@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartPrice AI - Mobile Price Comparison</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">SmartPrice<span>AI</span></div>
+    <nav>
+        <a href="/">Home</a>
+        <a href="#results">Compare Prices</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <p class="tagline">SMART SHOPPING STARTS HERE</p>
+
+        <h1>Find the Best Price<br>
+            <span>For Your Mobile</span>
+        </h1>
+
+        <p class="subtitle">
+            Search smartphones and compare prices across
+            different online shopping stores.
+        </p>
+
+        <div class="search-box">
+            <span>🔍</span>
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search iPhone 17, Samsung S25..."
+                autocomplete="off"
+            >
+            <button id="searchBtn">Search</button>
+        </div>
+
+        <p class="search-hint">
+            Try: iPhone 17, Samsung S25, Vivo V60
+        </p>
+    </div>
+</section>
+
+<section class="results-section" id="results">
+    <div class="section-heading">
+        <h2>Shopping Results</h2>
+        <p id="resultCount">Search your favourite mobile</p>
+    </div>
+
+    <div id="loader" class="loader" hidden>
+        Searching best prices...
+    </div>
+
+    <div id="error" class="error"></div>
+<div id="comparison"></div>
+
+<div class="section-heading" style="margin-top:35px">
+    <h2>All Shopping Offers</h2>
+    <p>Compare available offers from different stores</p>
+</div>
+
+    <div id="productContainer" class="product-grid"></div>
+</section>
+
+<footer>
+    <h2>SmartPrice AI</h2>
+    <p>Compare prices. Save money. Shop smarter.</p>
+</footer>
+
+<script src="{% static 'js/search.js' %}"></script>
+</body>
+</html>
